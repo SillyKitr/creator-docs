@@ -39,7 +39,7 @@ items:
   - name: Error
     summary: |
       An unrecoverable error has occured while setting up the connection
-      orduring the connection lifetime, cutting off the stream.
+      or during the connection lifetime, cutting off the stream.
     value: 2
     tags: []
     deprecation_message: ''
